@@ -27,7 +27,7 @@
       <div>
         <h1>隐私政策</h1>
         <p class="game-title">《穿越成小球的我居然要打一百万倍的敌人》</p>
-        <p class="facts"><span>TapTap Android · 第 5 版</span><span>更新及生效日期　<time datetime="2026-12-29">2026 年 12 月 29 日</time></span></p>
+        <p class="facts"><span>TapTap Android · 第 6 版</span><span>更新及生效日期　<time datetime="2026-12-31">2026 年 12 月 31 日</time></span></p>
       </div>
       <img class="orbit" src="../assets/orbit.svg" width="390" height="242" alt="">
     </div>
@@ -36,7 +36,10 @@
         <h2>本页目录</h2>
         <ol>
           <li><a href="#scope">适用范围</a></li>
-          <li><a href="#device">设备信息与账号</a></li>
+          <li><a href="#device">游戏运行与 Android ID</a></li>
+          <li><a href="#oaid">开放匿名设备标识符（OAID）</a></li>
+          <li><a href="#login">TapTap 账号登录</a></li>
+          <li><a href="#compliance">实名认证与防沉迷</a></li>
           <li><a href="#storage">云存档与本机数据</a></li>
           <li><a href="#stats">可选账号统计</a></li>
           <li><a href="#sdk">第三方 SDK 清单</a></li>
@@ -50,57 +53,42 @@
         <section id="scope">
           <h2>适用范围</h2>
           <p>聚光灯-小天狼星工作室（以下简称“我们”）提供《穿越成小球的我居然要打一百万倍的敌人》TapTap Android 版。本政策说明游戏如何处理你的信息，以及你可以怎样管理这些信息。</p>
-          <p class="key">我们使用 TapTap 账号登录，无需另注册游戏账号。首次启动时，你可以先阅读隐私政策和第三方 SDK 清单。选择「不同意并退出」会关闭游戏，不启动 Unity 和 TapSDK。</p>
+          <p class="key">首次启动或需要重新同意时，你可以先阅读隐私政策和第三方 SDK 清单。选择「不同意并退出」会关闭游戏，不启动 Unity 和 TapSDK。</p>
           <p>你可以仅同意必要服务。<strong>不勾选账号统计也能登录、游玩和同步存档。</strong></p>
         </section>
         <section id="device">
-          <h2>设备信息与账号</h2>
+          <h2>游戏运行与 Android ID</h2>
           <p>你同意后，Unity 引擎可能在每次初始化时通过 Android 系统接口读取 Android ID 以区分设备，读取设备型号、系统版本和图形能力以适配画面。读取 Android ID 无需电话权限。</p>
-          <p>登录或恢复登录时，TapSDK 联网处理应用内账号标识、授权凭证、昵称和头像，用于确认身份、展示资料。登录状态由 TapSDK 管理，游戏不另存登录凭证。</p>
+          <p>同意必要服务后，TapSDK 也可能读取 Android ID，用于检查兼容性和排查故障。各项服务涉及的设备和网络信息见第三方 SDK 清单。</p>
+          <p>本游戏申请联网和查看网络状态权限，用于登录、认证和同步存档，不申请电话或存储权限。</p>
+        </section>
+        <section id="oaid">
+          <h2>开放匿名设备标识符（OAID）</h2>
+          <p class="key">游戏自身代码不读取、不使用 OAID（开放匿名设备标识符），也不向第三方 SDK 提供 OAID。</p>
+          <p>Android ID 与 OAID 是两种不同的设备标识。登录、实名认证、防沉迷和云存档使用 TapTap 应用内账号标识，不要求你提供 OAID。</p>
+        </section>
+        <section id="login">
+          <h2>TapTap 账号登录</h2>
+          <p>我们使用 TapTap 账号登录，无需另注册游戏账号。登录或恢复登录时，TapSDK 联网处理应用内账号标识、授权凭证、昵称和头像，用于确认身份、展示资料。登录状态由 TapSDK 管理，游戏不另存登录凭证。</p>
+        </section>
+        <section id="compliance">
+          <h2>实名认证与防沉迷</h2>
           <p>登录后，游戏将应用内账号标识交给 TapTap 做实名认证和防沉迷校验，根据返回结果决定是否允许游玩。实名材料由平台处理，游戏不保存实名材料，也不查询年龄段。</p>
         </section>
         <section id="storage">
           <h2>云存档与本机数据</h2>
           <p>通过认证后，游戏按账号读取和上传修炼进度、源晶及部分设置。首次同步会核对本机旧档。游戏还会同步随机生成的安装标识、存档版本、保存时间、游戏版本和平台信息，用于识别存档来源和处理冲突。</p>
-          <p>自动攻击等玩法设置跨端同步。音量、静音、动态背景和战斗震动在安卓设备间同步。触控布局和隐私选择只保存在本机。</p>
+          <p>安装标识由游戏随机生成，独立于 Android ID 和 OAID。自动攻击等玩法设置跨端同步。音量、静音、动态背景和战斗震动在安卓设备间同步。触控布局和隐私选择只保存在本机。</p>
           <p>本机在应用私有目录保存授权记录和按账号区分的存档缓存，供下次启动和同步使用。清除应用数据或卸载会移除这些本机数据，不会自动删除云存档。</p>
           <p>云存档用于保留你的跨设备进度。你可以申请删除。TapTap 按其隐私政策在提供服务所必需的最短时间内保存相关信息，法律法规另有要求的除外。超过必要期限后删除或匿名化处理。</p>
         </section>
         <section id="stats">
           <h2>可选账号统计</h2>
-          <p>「同时同意账号统计」默认不勾选。不勾选也能登录、游玩和同步存档。另行同意后，TapDB 统计设备启动，认证通过后才按应用内账号标识关联跨端活跃和游玩时长，用于改善游戏。</p>
+          <p class="key">「同时同意账号统计」默认不勾选。不勾选也能登录、游玩和同步存档。另行同意后，TapDB 统计设备启动，用于改善游戏。</p>
+          <p>认证通过后，游戏才以应用内账号标识关联跨端活跃和游玩时长，不使用 OAID 关联账号。统计涉及的信息和处理方式见第三方 SDK 清单中的 TapDB 条目。</p>
         </section>
         <section id="sdk">
           <h2>第三方 SDK 清单</h2>
-          <p>以下三项服务均由易玩（上海）网络科技有限公司提供。</p>
-          <div class="sdk">
-            <h3>TapSDK · 登录、实名认证与防沉迷</h3>
-            <dl>
-              <dt>提供方</dt><dd>易玩（上海）网络科技有限公司</dd>
-              <dt>账号服务</dt><dd>登录与认证时通过 TapSDK 处理账号标识和授权凭证，用昵称、头像展示账号资料，并按平台返回的认证结果限制游玩。</dd>
-              <dt>设备与网络</dt><dd>TapSDK 在初始化或发起授权时可能读取 Android ID，在启动或使用服务时可能获取设备型号、系统版本、CPU、内存、网络类型和 IP 地址，用于联网、检查兼容性和排查故障。还可能查询是否安装 TapTap 客户端，以便调用或引导安装。</dd>
-              <dt>权限</dt><dd>本游戏申请联网和查看网络状态权限，不申请电话或存储权限。</dd>
-            </dl>
-            <a class="external" href="https://developer.taptap.cn/docs/sdk/start/agreement/">TapSDK 隐私政策</a>
-          </div>
-          <div class="sdk">
-            <h3>TapTap 云存档</h3>
-            <dl>
-              <dt>提供方</dt><dd>易玩（上海）网络科技有限公司</dd>
-              <dt>同步存档</dt><dd>认证通过后，按账号联网读写游戏进度、源晶、部分设置及同步记录，供不同设备继续游戏。</dd>
-              <dt>同步内容</dt><dd>具体同步项目和保存方式见<a href="#storage">云存档与本机数据</a>。</dd>
-            </dl>
-            <a class="external" href="https://developer.taptap.cn/docs/sdk/start/agreement/">TapSDK 隐私政策</a>
-          </div>
-          <div class="sdk">
-            <h3>TapDB · 可选账号统计</h3>
-            <dl>
-              <dt>提供方</dt><dd>易玩（上海）网络科技有限公司</dd>
-              <dt>数据分析</dt><dd>仅在另行同意后开启。分析可能涉及应用内账号标识、设备标识（含 Android ID）、设备型号与版本、系统版本、CPU、内存、手机样式、传感器列表、网络类型、IP 地址、Wi-Fi 信息及启动、活跃和游玩时长记录。</dd>
-              <dt>用途</dt><dd>了解游戏的使用情况，改善游戏体验。认证通过后才关联账号。</dd>
-            </dl>
-            <a class="external" href="https://developer.taptap.cn/docs/sdk/start/agreement/">TapSDK 隐私政策</a>
-          </div>
           <div class="sdk">
             <h3>Unity 3D 游戏引擎</h3>
             <dl>
@@ -110,11 +98,48 @@
             </dl>
             <a class="external" href="https://unity.cn/public/legal/china-privacy-policy/">Unity 中国隐私政策</a>
           </div>
+          <div class="sdk">
+            <h3>TapSDK · TapTap 登录</h3>
+            <dl>
+              <dt>提供方</dt><dd>易玩（上海）网络科技有限公司</dd>
+              <dt>登录与授权</dt><dd>登录或恢复登录时，联网处理应用内账号标识和授权凭证以确认身份，用昵称、头像展示账号资料。可能查询是否安装 TapTap 客户端，以便调用或引导安装。</dd>
+              <dt>设备与网络</dt><dd>初始化或发起授权时可能通过系统接口读取 Android ID。启动或使用服务时可能获取设备型号、系统版本、CPU、内存、网络类型和 IP 地址，用于联网、检查兼容性和排查故障。</dd>
+            </dl>
+            <a class="external" href="https://developer.taptap.cn/docs/sdk/start/agreement/">TapSDK 隐私政策</a>
+          </div>
+          <div class="sdk">
+            <h3>TapSDK · 实名认证与防沉迷</h3>
+            <dl>
+              <dt>提供方</dt><dd>易玩（上海）网络科技有限公司</dd>
+              <dt>合规校验</dt><dd>登录后，通过网络提交应用内账号标识，平台处理实名材料并返回合规校验结果，游戏据此管理游玩资格和时长。</dd>
+              <dt>设备与网络</dt><dd>初始化或发起授权时可能通过系统接口读取 Android ID。启动或使用服务时可能获取设备型号、系统版本、CPU、内存、网络类型和 IP 地址，用于联网、检查兼容性和排查故障。</dd>
+            </dl>
+            <a class="external" href="https://developer.taptap.cn/docs/sdk/start/agreement/">TapSDK 隐私政策</a>
+          </div>
+          <div class="sdk">
+            <h3>TapTap 云存档</h3>
+            <dl>
+              <dt>提供方</dt><dd>易玩（上海）网络科技有限公司</dd>
+              <dt>同步存档</dt><dd>认证通过后，按账号联网读写游戏进度、源晶、部分设置和同步记录，供不同设备继续游戏。同步项目、安装标识和保存方式见「云存档与本机数据」。</dd>
+              <dt>设备与网络</dt><dd>初始化或发起授权时可能通过系统接口读取 Android ID。启动或使用服务时可能获取设备型号、系统版本、CPU、内存、网络类型和 IP 地址，用于联网、检查兼容性和排查故障。</dd>
+            </dl>
+            <a class="external" href="https://developer.taptap.cn/docs/sdk/start/agreement/">TapSDK 隐私政策</a>
+          </div>
+          <div class="sdk">
+            <h3>TapDB · 可选账号统计</h3>
+            <dl>
+              <dt>提供方</dt><dd>易玩（上海）网络科技有限公司</dd>
+              <dt>启用时机</dt><dd>仅在另行同意后联网统计启动、活跃和游玩时长，用于改善游戏。认证通过后才关联应用内账号标识。</dd>
+              <dt>设备与网络</dt><dd>分析可能涉及 Android ID、设备型号与版本、系统版本、CPU、内存、手机样式、传感器列表、网络类型、IP 地址和 Wi-Fi 信息。</dd>
+              <dt>OAID</dt><dd>游戏已关闭 TapSDK 的广告标识采集和通过反射读取 OAID 的选项。即使开启账号统计，游戏也不向 TapDB 传入 OAID。</dd>
+            </dl>
+            <a class="external" href="https://developer.taptap.cn/docs/sdk/start/agreement/">TapSDK 隐私政策</a>
+          </div>
         </section>
         <section id="choices">
           <h2>你的选择与权利</h2>
           <p>进入「游戏设置 → 隐私政策」，可查看详情、更改统计选择或撤回同意。更改选择并确认后会退出游戏，下次启动生效。选择「撤回并退出」并确认后，游戏会删除本机授权记录并退出，下次启动可以重新选择。</p>
-          <p>撤回同意不会注销 TapTap 账号，也不会自动删除云存档或以往统计记录。如需申请处理，请<a href="#contact">联系我们</a>。</p>
+          <p>撤回同意不会注销 TapTap 账号，也不会自动删除云存档或以往统计记录。如需申请处理，请联系我们。</p>
         </section>
         <section id="minors">
           <h2>未成年人保护</h2>
@@ -122,8 +147,10 @@
         </section>
         <section id="website">
           <h2>网页访问与政策更新</h2>
-          <p>本网页由 GitHub Pages 托管。访问网页时，GitHub 会出于安全目的记录并保存访问者的 IP 地址。本页未添加访问统计脚本，也无需登录或填写表单。详情见<a href="https://docs.github.com/zh/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages 说明</a>和<a href="https://docs.github.com/zh/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>。</p>
-          <p>如政策有更新，我们会在本页标明新版本、更新日期和生效日期。需重新取得同意时，游戏会再次向你展示提示。</p>
+          <p>本政策的网页由 GitHub Pages 托管。仅在你访问该网页时，GitHub 会出于安全目的记录并保存访问者的 IP 地址。政策网页未添加访问统计脚本，也无需登录或填写表单。</p>
+          <a class="external" href="https://docs.github.com/zh/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages 说明</a>
+          <a class="external" href="https://docs.github.com/zh/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>
+          <p>如政策有更新，我们会标明新版本、更新日期和生效日期。需重新取得同意时，游戏会再次向你展示提示。</p>
         </section>
         <section id="contact">
           <h2>联系我们</h2>
